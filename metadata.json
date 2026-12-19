@@ -1,0 +1,6 @@
+{
+  "name": "Vespera",
+  "description": "Лёгкий тёмный мессенджер со стеклянным интерфейсом, локальным шифрованием данных, видео-баннером профиля и Go-сборкой .exe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

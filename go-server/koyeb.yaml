@@ -1,0 +1,24 @@
+# Koyeb App & Service Specification (Free Tier)
+# Deploy via Koyeb CLI: koyeb app init vespera --docker Dockerfile --ports 3000:http --routes /:3000
+name: vespera-messenger
+services:
+  - name: vespera-web
+    type: web
+    instance_type: free
+    regions:
+      - fra
+    ports:
+      - port: 3000
+        protocol: http
+    routes:
+      - path: /
+        port: 3000
+    env:
+      - key: PORT
+        value: "3000"
+      - key: VESPERA_DATA_DIR
+        value: "/tmp/vespera-data"
+    health_checks:
+      - http:
+          path: /api/health
+          port: 3000

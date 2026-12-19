@@ -1,0 +1,25 @@
+{
+  "users": {},
+  "posts": [],
+  "chats": {
+    "general": {
+      "id": "general",
+      "title": "Общий канал Vespera",
+      "visibility": "public",
+      "memberIds": [],
+      "createdAt": 1797602407954
+    },
+    "golang-dev": {
+      "id": "golang-dev",
+      "title": "Go и сборка .exe",
+      "visibility": "public",
+      "memberIds": [],
+      "createdAt": 1797602407954
+    }
+  },
+  "messages": {
+    "general": [],
+    "golang-dev": []
+  },
+  "friendRequests": []
+}
